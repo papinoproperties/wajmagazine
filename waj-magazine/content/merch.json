@@ -1,0 +1,22 @@
+{
+  "shop": "https://shop.wajmagazine.com",
+  "note": "Featured We Are Jersey merch shown on wajmagazine.com. Images are served by Fourthwall. Edit this list to change featured items.",
+  "items": [
+    {"slug": "our-new-jersey-home-2026-holiday-t-shirt", "name": "Our New Jersey Home 2026 Holiday Tee", "price": 29, "holiday": true,
+     "img": "https://imgproxy.fourthwall.dev/3XoKJlPGVkRHz-oiNRdJYLpwzmfTfv2FbK8w8bGCzcg/w:720/sm:1/enc/7elnwxfiVeLKk_5Q/-OZt3_kUqDXLigRy/XeTdlZFWlj5vrvNE/O2QPweS77sbsCl1a/WIVq0GD46Sc-KTZO/dkFKaDw1bPCFsrSt/FaYNds3iJPgXQ6Yj/G5UKxWatoGnYdVp7/LD5r-TXowpX93RpP/um1rfonzkjsk_uEM/fsxAQMTCuNWxi-K0/1QVevvW8Q3NSy-zk/-tpgIvX1K-xO1iog/0rSm9lSS3BuNYtg-/dVOYcpMxTFU.jpg"},
+    {"slug": "we-are-jersey-classic-cotton-heritage-hoodie", "name": "We Are Jersey Classic Heritage Hoodie", "price": 41,
+     "img": "https://imgproxy.fourthwall.dev/0PX3faSBB9WoIHiWKmyzVBYZ0Hyaql16t1lnmwGtUGU/w:720/sm:1/enc/qebCtt1Rnw-jt6Zs/SA4gQsSRVguS52nY/cPGmDaz6-QFRi_qM/oQ3sVLD2GmY4_CNF/FBbo_heMFZ0a1NdG/qMDkB0RvZ5sWTbPr/pcc2PfepnMQG2gh5/Xe3BAdgJXkpIs7eZ/mxN3tb-4wX58cxPw/Ew9k1VKuTyWwwsaX/fDBwzg-Ip7R8hPDt/sWqAe601bUVNYtHK/9GTIrmnPuDWb8fUq/lx-2BxYD4GAKkIHW/eCzum9R-zms.jpg"},
+    {"slug": "christmas-in-the-garden-state-new-jersey-t-shirt", "name": "Christmas in the Garden State Tee", "price": 29, "holiday": true,
+     "img": "https://imgproxy.fourthwall.dev/lze7Rfn7OvqTplM0skhSqkmW9lc77SpCcoS_PPnhQg8/w:720/sm:1/enc/zKgI1yqCxqcMM0IG/QhO2I7RcISRer2yn/G8r0L8GblHVS79_1/QtP5AYQPYzDDTLpW/WTfnXyNFlQE4p7Nu/CIeT8yJyTxORjAvy/GgcgGUnbRCuwdxKE/RR8rtRq7cDy9dcSM/OcgzzHwhPTJYInIk/4d0j35JMayjxGezm/gTEm6GHqgDt5u85b/HVaF2b1dQ0cVHf2X/aDo0R2wmPdTtnlLg/SSLS2FL79e53kued/BU-4T61CW40.jpg"},
+    {"slug": "waj-magazine-editorial-department-t-shirt-compact-graphic", "name": "WAJ Magazine Editorial Department Tee", "price": 29,
+     "img": "https://imgproxy.fourthwall.dev/nh6UXRfNNjVuDLSAF8ktjRhtNIyyRohDq3yRMdzMczo/w:720/sm:1/enc/Ap7xWDbdOzAFZRkJ/usiecmofr6L91oI4/Gf1SMTeC4K-9pL6-/S_5fhSK6VGI43eI1/WzHhX19iKT1HXy2o/WAqVcBF_12EhlB1g/PbdeVT4E2q7PCJKQ/EsisoEz_6EDN3CMq/VnoXwKp3HTfsecgr/Y-u5pKwddvVaFtIg/DB1MgPFyqN0hEBL1/VMS2WYdcTT4gLV6w/IElHxHSCbCnforIa/unk5b1kLzMQFANqJ/2aLYNzvBgSw.jpg"},
+    {"slug": "home-for-the-holidays-new-jersey-t-shirt", "name": "Home for the Holidays New Jersey Tee", "price": 29, "holiday": true,
+     "img": "https://imgproxy.fourthwall.dev/CcH4EFvFD3L1GOVpcY2aBw-wjrIoxhCTm2Of8mt-ypI/w:720/sm:1/enc/o5PvvPE6YY7QAQ0K/hK_iRGnvoL1GTBAi/qe9vaRZqB94hRRWe/QZ41kgA5GE4bkdNY/mTiYTHE7UvEkpcze/CKIFbAMDtvy9bRe1/jagXzryieSg51R3C/41-zLbBiv94Xr08Q/Vk3CEapaLm7XAqpW/FQV__lp7YKnr6PJE/B93VCFjoJzG0R3Po/T59-55sUEdkN40-3/0jqFx9DSHmfWOeRB/z2hm3RfnC3-PdasO/i95KmE6xVug.jpg"},
+    {"slug": "jersey-is-the-culture-t-shirt", "name": "Jersey Is the Culture Tee", "price": 29,
+     "img": "https://imgproxy.fourthwall.dev/xbCCk6L6xWVlk89hVewGcLG-WL2RMcNG0VBUCYwOke8/w:720/sm:1/enc/afVS8z7OvkUFleRY/StiQW6mT3f9tyfxr/PJAJZAQhFZdoQMhT/Zy3h6QFLtv84KAe5/kglXtHwldKP-k_UE/JJcoxQVCJxdlQqA_/BYmpCw1Ra_BkSLmv/F-pWChSBbUFHO8KO/U-pON8J1YYP5Vhdk/so0oe6JNwB3OsRq4/7RK-E5ZRD7rlJSZf/VgII7FURvwmjDg5w/vyTYS6USUPDW_gBG/UITBfWzZ5FFGXpTj/SCMhpRjYYAk.jpg"},
+    {"slug": "we-are-jersey-core-t-shirt", "name": "We Are Jersey Core Tee", "price": 29,
+     "img": "https://imgproxy.fourthwall.dev/mcp0K9LQNL6sFp8blLcumYAm-eNTeuwhJEhkFvNJ69I/w:720/sm:1/enc/RyrDoTTu6K2baq70/tcvDK-N6yGKuekaw/RUHNqoi9bkyHPgYs/XHjx6vCgIVFfFpRj/2GEQwqZlKWYNBjtp/-iuI_qfLWdwnlX8p/0WREhRvvJ3knBjM3/zb74Mv0NxKTCJ6C4/X1VB6YLLx-DXGX5h/5oIaNDbKNCP4bjOf/gSrUvCyKzgO5tdAY/E0jbAZRimNXJ9NG9/HN2ZR3ghNGcqa2iK/YTafaDZeyTBNZVNw/Jf2_P-gEVYA.jpg"},
+    {"slug": "support-jersey-creatives-t-shirt", "name": "Support Jersey Creatives Tee", "price": 29,
+     "img": "https://imgproxy.fourthwall.dev/PRnuKmhGOW7exEJbN8tAB7jP-tAFYSWv6LfeuSL_pcw/w:720/sm:1/enc/CTBou7f-furWlloS/pCZLeJjZkdB-VTE5/lrxtT7Yt4qZEVps5/mWzNGe7Fe_PEZxtd/6ulW-ZET0pMpWNXu/O6Avp6ps6wPlMGfo/QcAojwJKCviVB1WN/86EObhpAFdh9OCnq/mmhAz4S-9ZihOI3r/jtulMzwGGDpCcaEY/IDyeUhVfWsvI_ZPJ/6aCeBTqz794op2vE/U0D3ppp_IggY0glM/b0dsX3yIWSJpOmJX/aO2M5rKJ17c.jpg"}
+  ]
+}
