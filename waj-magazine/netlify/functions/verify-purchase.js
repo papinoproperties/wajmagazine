@@ -20,13 +20,14 @@ exports.handler = async (event) => {
     });
     if (!response.ok) return reply(response.status === 404 ? 404 : 502, { verified: false });
     const session = await response.json();
-    if (session.id !== sessionId || !session.livemode || !links.has(session.payment_link)) return reply(404, { verified: false });
+    const fromCart = session.metadata && session.metadata.source === 'waj-cart';
+    if (session.id !== sessionId || !session.livemode || !(links.has(session.payment_link) || fromCart)) return reply(404, { verified: false });
     if (session.status !== 'complete' || session.payment_status !== 'paid') return reply(200, { verified: false, reason: 'payment_not_confirmed' });
     if (session.currency !== 'usd' || !Number.isSafeInteger(session.amount_total) || session.amount_total <= 0) return reply(502, { verified: false });
     const ref = /^([A-Z0-9-]+)_(DIGITAL|PRINT)-USD[0-9.]+$/.exec(session.client_reference_id || '');
-    const productId = ref && ref[1].startsWith('WAJ-') ? ref[1] + '-' + ref[2] : null;
+    const productId = fromCart ? 'CART' : (ref && ref[1].startsWith('WAJ-') ? ref[1] + '-' + ref[2] : null);
     return reply(200, {
-      verified: true, value: session.amount_total / 100, currency: 'USD', quantity: 1,
+      verified: true, value: session.amount_total / 100, currency: 'USD', quantity: fromCart ? ((session.metadata.items || '').split(',').filter(Boolean).length || 1) : 1,
       product_id: productId,
       event_id: createHash('sha256').update(sessionId).digest('hex')
     });
