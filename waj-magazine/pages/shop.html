@@ -662,11 +662,13 @@
         <div style="width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.6);flex-shrink:0;"></div>
         <div>
           <span style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,0.8);display:block;margin-bottom:3px;">Print Copy</span>
-          <strong style="font-size:20px;font-weight:700;color:#FFFFFF;font-family:'Bebas Neue',sans-serif;letter-spacing:.04em;">$30.99 + $10 shipping</strong>
+          <strong id="heroPrintPrice" style="font-size:20px;font-weight:700;color:#FFFFFF;font-family:'Bebas Neue',sans-serif;letter-spacing:.04em;">$30.99 + $10 shipping</strong>
         </div>
       </div>
     </div>
   </div>
+
+  <div data-waj-holiday></div>
 
   <!-- APPAREL CALLOUT (apparel is sold on the We Are Jersey Fourthwall shop) -->
   <div style="background:#1A1A1A;padding:18px 40px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
@@ -688,6 +690,33 @@
   <div class="shop-section">
     <div class="section-label">All Issues</div>
     <div class="shop-grid" id="shopGrid">
+
+      <!-- Complete Digital Collection (shown only when one-cart checkout is switched on) -->
+      <div class="shop-card" id="WAJ-COLLECTION" data-year="latest 2025 2024 2023 2022" style="display:none;border:2px solid #7A0000;">
+        <div class="shop-card-img">
+          <img src="/assets/images/waj-complete-digital-collection.jpg" alt="WAJ Magazine Complete Digital Collection: every issue cover" loading="lazy" />
+          <span style="position:absolute;top:12px;left:12px;background:#7A0000;color:#fff;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;">Best value</span>
+        </div>
+        <div class="shop-card-body">
+          <h3>Complete Digital Collection</h3>
+          <p style="font-size:12px;color:#555;line-height:1.6;margin:0 0 12px;">All <span id="bundleCount">19</span> WAJ Magazine issues as digital PDFs, emailed within 24 hours. <strong style="color:#7A0000;">Save over 55%</strong> vs. buying them one by one.</p>
+          <div class="purchase-options">
+            <div class="purchase-option" onclick="addToCart(this, 'Complete Digital Collection', 'digital', 49.99, 'waj-complete-digital-collection.jpg', 'WAJ-COLLECTION')">
+              <div class="option-info">
+                <div class="option-dot digital"></div>
+                <div>
+                  <div class="option-label digital">All Issues · Digital PDF</div>
+                  <div class="option-sub">Delivered by email within 24 hrs</div>
+                </div>
+              </div>
+              <div class="option-right">
+                <span class="option-price">$49.99</span>
+                <button class="add-btn">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <!-- Issue 042 - Honey Bxby -->
       <div class="shop-card" id="WAJ-042-HONEY-BXBY" data-year="latest 2025">
@@ -1221,21 +1250,10 @@
       </div>
     </div>
 
-    <!-- APPAREL TEASER -->
-    <div class="apparel-teaser">
-      <div>
-        <span class="coming-soon-badge">Coming Soon</span>
-        <h2>JERSEY CURATED<br>GEAR</h2>
-        <p>Classic WAJ shirts and sweatshirts are on the way. We Are Jersey apparel designed for the culture — drop your email to be the first to know when it launches.</p>
-        <div class="notify-form">
-          <input type="email" placeholder="your@email.com" id="notifyEmail" />
-          <button onclick="handleNotify()">Notify Me</button>
-        </div>
-      </div>
-      <div class="apparel-visual">WAJ</div>
-    </div>
-
+    <!-- APPAREL: featured We Are Jersey merch (from /content/merch.json) -->
   </div><!-- end shop-section -->
+
+  <div data-waj-merch data-place="shop"></div>
 
   <!-- FOOTER -->
   <footer>
@@ -1262,12 +1280,40 @@
   <script>
     // ── CART STATE ──
     let cart = [];
+    // One-cart checkout (free shipping on 2+ print copies, digital collection). Switches on by itself
+    // once STRIPE_SECRET_KEY is set in Netlify; until then the shop keeps using Stripe Payment Links.
+    let cartCheckoutReady = false;
+    const FREE_SHIP_MIN = 2;
+    fetch('/.netlify/functions/create-checkout', { cache: 'no-store' }).then(r => r.json()).then(d => {
+      if (!d || !d.ready) return;
+      cartCheckoutReady = true;
+      const bundle = document.getElementById('WAJ-COLLECTION');
+      if (bundle) bundle.style.display = '';
+      if (d.bundle && d.bundle.issues) document.getElementById('bundleCount').textContent = d.bundle.issues;
+      const hero = document.getElementById('heroPrintPrice');
+      if (hero) hero.textContent = '$30.99 · Free shipping on 2+';
+      document.querySelectorAll('.option-sub').forEach(el => { if (el.textContent.trim() === '+ $10.00 shipping') el.textContent = '+ $10 shipping · free on 2+ copies'; });
+      updateCart();
+    }).catch(() => {});
+    function shippingFor(printCount) {
+      if (!printCount) return 0;
+      if (cartCheckoutReady) return printCount >= FREE_SHIP_MIN ? 0 : 10;
+      return printCount * 10;
+    }
 
     function addToCart(optionEl, name, type, price, img, productId) {
       const id = (productId || name) + '|' + type;
       const existing = cart.find(i => i.id === id);
       if (existing) {
         showToast(`${name} (${type}) already in cart`);
+        return;
+      }
+      if (productId === 'WAJ-COLLECTION') {
+        const before = cart.length;
+        cart = cart.filter(i => i.type !== 'digital');
+        if (cart.length < before) showToast('Single digital issues removed: they are included in the collection');
+      } else if (type === 'digital' && cart.some(i => i.productId === 'WAJ-COLLECTION')) {
+        showToast(`${name} is already included in the Complete Digital Collection`);
         return;
       }
       cart.push({ id, name, type, price, img, productId: productId || name });
@@ -1302,7 +1348,7 @@
       }
 
       const printCount = cart.filter(i => i.type === 'print').length;
-      const shipping = printCount * 10;
+      const shipping = shippingFor(printCount);
       const subtotal = cart.reduce((sum, i) => sum + i.price, 0);
       const grandTotal = subtotal + shipping;
 
@@ -1312,7 +1358,7 @@
           <div class="cart-item-info">
             <div class="item-name">${item.name}</div>
             <div class="item-type ${item.type}">${item.type === 'digital' ? 'Digital PDF' : 'Print Copy'}</div>
-            ${item.type === 'print' ? '<div class="item-note">+ $10.00 shipping</div>' : '<div class="item-note">Delivered by email within 24 hours</div>'}
+            ${item.type === 'print' ? `<div class="item-note">${cartCheckoutReady ? 'Free shipping on 2+ print copies' : '+ $10.00 shipping'}</div>` : '<div class="item-note">Delivered by email within 24 hours</div>'}
           </div>
           <div>
             <div class="cart-item-price">$${item.price.toFixed(2)}</div>
@@ -1323,8 +1369,10 @@
 
       totalEl.textContent = `$${grandTotal.toFixed(2)}`;
 
-      if (printCount > 0) {
-        shippingEl.innerHTML = `Includes <span>$${shipping.toFixed(2)} shipping</span> for ${printCount} print issue${printCount > 1 ? 's' : ''}.`;
+      if (printCount > 0 && shipping === 0) {
+        shippingEl.innerHTML = `<span>Free shipping</span> on your ${printCount} print issues.`;
+      } else if (printCount > 0) {
+        shippingEl.innerHTML = `Includes <span>$${shipping.toFixed(2)} shipping</span> for ${printCount} print issue${printCount > 1 ? 's' : ''}.` + (cartCheckoutReady ? ' Add another print issue for <span>free shipping</span>.' : '');
       } else {
         shippingEl.textContent = 'No shipping — all digital downloads.';
       }
@@ -1354,9 +1402,27 @@
     const STRIPE_DIGITAL_LINK = 'https://buy.stripe.com/cNi3cvfLp2KyfnYaTw33W01';
     const STRIPE_PRINT_LINK   = 'https://buy.stripe.com/00w28r6aP2Ky4Jk9Ps33W00';
 
-    document.getElementById('checkoutBtn').addEventListener('click', () => {
+    document.getElementById('checkoutBtn').addEventListener('click', async () => {
       const btn = document.getElementById('checkoutBtn');
       if (!cart.length) return;
+
+      if (cartCheckoutReady) {
+        btn.disabled = true;
+        btn.textContent = 'Redirecting to Checkout...';
+        try {
+          const r = await fetch('/.netlify/functions/create-checkout', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ items: cart.map(i => ({ productId: i.productId, type: i.type })) })
+          });
+          const d = await r.json();
+          if (r.ok && d.url) { window.location.href = d.url; return; }
+          showToast(d.error && d.error !== 'checkout_failed' ? d.error : 'Checkout could not start. Please try again.', true);
+        } catch (e) { showToast('Checkout could not start. Please try again.', true); }
+        btn.disabled = false;
+        btn.textContent = 'Proceed to Checkout';
+        return;
+      }
+      if (cart.some(i => i.productId === 'WAJ-COLLECTION')) { showToast('The collection is unavailable right now. Please try again later.', true); return; }
 
       const digitalItems = cart.filter(i => i.type === 'digital');
       const printItems   = cart.filter(i => i.type === 'print');
@@ -1540,5 +1606,6 @@
 })();
 </script>
   <script src="/assets/js/pinterest-measurement.js" defer></script>
+  <script src="/assets/js/waj-extras.js" defer></script>
 </body>
 </html>
