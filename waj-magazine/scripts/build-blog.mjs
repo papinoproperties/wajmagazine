@@ -177,8 +177,10 @@ ${navHtml}
           </a>
         </div>
       </div>
+      <div data-waj-merch data-place="article" data-compact></div>
     </article>
     ${relatedHtml}
+  <script src="/assets/js/waj-extras.js" defer></script>
   </div>
 
   ${tail}`;
