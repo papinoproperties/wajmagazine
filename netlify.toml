@@ -1,0 +1,165 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/shop"
+  to = "/pages/shop.html"
+  status = 200
+
+[[redirects]]
+  from = "/issues"
+  to = "/pages/issues.html"
+  status = 200
+
+[[redirects]]
+  from = "/features"
+  to = "/pages/features.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog"
+  to = "/pages/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/advertise"
+  to = "/pages/advertise.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/pages/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/events"
+  to = "/pages/events.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/pages/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/press"
+  to = "/pages/press.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms"
+  to = "/pages/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/pages/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/post"
+  to = "/pages/post.html"
+  status = 200
+
+[[redirects]]
+  from = "/submit-post"
+  to = "/pages/submit-post.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin"
+  to = "/pages/admin.html"
+  status = 200
+
+[[redirects]]
+  from = "/order-success"
+  to = "/pages/order-success.html"
+  status = 200
+
+[[redirects]]
+  from = "/editorial-standards"
+  to = "/pages/editorial-standards.html"
+  status = 200
+
+[[redirects]]
+  from = "/corrections"
+  to = "/pages/corrections.html"
+  status = 200
+
+# 301 redirects for duplicate blog post URLs
+[[redirects]]
+  from = "/blog/jersey-club-101-history-newark"
+  to = "/blog/jersey-club-101-history-sound-newark-signature-genre"
+  status = 301
+
+[[redirects]]
+  from = "/blog/new-jersey-real-estate-market-2026"
+  to = "/blog/new-jersey-real-estate-market-2026-buyers-sellers-renters"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-start-a-small-business-in-new-jersey"
+  to = "/blog/how-to-start-small-business-new-jersey-2026-guide"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-find-black-owned-businesses-in-new-jersey"
+  to = "/blog/how-to-find-support-black-owned-businesses-new-jersey"
+  status = 301
+
+[[redirects]]
+  from = "/blog/new-jersey-film-production-2026-update"
+  to = "/blog/new-jersey-film-trails-complete-guide-2026"
+  status = 301
+
+
+[[redirects]]
+  from = "/thank-you"
+  to = "/pages/thank-you.html"
+  status = 200
+
+[[redirects]]
+  from = "/subscribe"
+  to = "/pages/subscribe.html"
+  status = 200
+
+[[redirects]]
+  from = "/event"
+  to = "/pages/event-template.html"
+  status = 200
+
+[[redirects]]
+  from = "/event-template"
+  to = "/pages/event-template.html"
+  status = 200
+
+[[redirects]]
+  from = "/media-kit"
+  to = "/pages/media-kit.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=()"
+    Cross-Origin-Opener-Policy = "same-origin-allow-popups"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://identity.netlify.com https://pagead2.googlesyndication.com https://www.google-analytics.com https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://www.google-analytics.com https://stats.g.doubleclick.net https://wajmagazine.com https://api.netlify.com https://challenges.cloudflare.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wajmagazine.com https://api.netlify.com; upgrade-insecure-requests;"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+    Cache-Control = "public, max-age=86400"
