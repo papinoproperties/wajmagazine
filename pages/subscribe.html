@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Subscribe to WAJ Magazine | New Jersey Culture, Music & Community</title>
+  <meta name="description" content="Join the WAJ Insider list and get new issues, event announcements, and exclusive stories delivered to your inbox. Free. No spam."/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:title" content="Subscribe to WAJ Magazine"/>
+  <meta property="og:description" content="Get new issues, events, and exclusive stories from NJ's leading culture magazine."/>
+  <meta property="og:image" content="https://wajmagazine.com/Magazine_Cover.png"/>
+  <meta property="og:url" content="https://wajmagazine.com/subscribe"/>
+  <link rel="canonical" href="https://wajmagazine.com/subscribe"/>
+    <!-- REPLACE XXXXXXXXXX with your actual Google Search Console verification code -->
+  <meta name="google-site-verification" content="0DzDXZJKmQt41ZaBz3R_sNYUJ8n9s6xCq3VNO1MmZ9E"/>
+  <link rel="icon" href="/waj-red-logo.png" type="image/png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet"/>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MBG1ZXVMHE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MBG1ZXVMHE');</script>
+  <style>
+    :root{--crimson:#7A0000;--black:#0A0A0A;--white:#fff;--text-muted:#555;--border:#E0E0E0;--font-display:'Bebas Neue',sans-serif;--font-body:'Montserrat',sans-serif;--font-ed:'Playfair Display',serif;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--black);color:var(--white);font-family:var(--font-body);min-height:100vh;}
+    a{text-decoration:none;color:inherit;}
+    *:focus-visible{outline:3px solid #fff!important;outline-offset:3px!important;border-radius:2px;}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:70px;background:rgba(10,10,10,.97);border-bottom:2px solid var(--crimson);}
+    .nav-logo img{height:44px;}
+    .nav-back{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#888;transition:color .2s;}
+    .nav-back:hover{color:#fff;}
+
+    /* ── SPLIT LAYOUT ── */
+    .page-wrap{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;padding-top:70px;}
+    .left-panel{background:var(--crimson);padding:80px 60px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;}
+    .left-panel::before{content:'WAJ';position:absolute;right:-40px;bottom:-60px;font-family:var(--font-display);font-size:260px;color:rgba(0,0,0,.18);line-height:1;pointer-events:none;}
+    .issue-stack{display:flex;gap:-24px;margin-bottom:40px;position:relative;z-index:2;}
+    .issue-stack img{width:140px;aspect-ratio:3/4;object-fit:cover;object-position:top;border:3px solid rgba(255,255,255,.15);}
+    .issue-stack img:nth-child(2){margin-left:-30px;margin-top:16px;}
+    .issue-stack img:nth-child(3){margin-left:-30px;}
+    .left-panel h2{font-family:var(--font-display);font-size:clamp(52px,5vw,76px);letter-spacing:.04em;color:#fff;line-height:.95;margin-bottom:16px;position:relative;z-index:2;}
+    .left-panel .ed{font-family:var(--font-ed);font-style:italic;font-size:18px;color:rgba(255,255,255,.75);margin-bottom:32px;position:relative;z-index:2;}
+    .perks{list-style:none;display:flex;flex-direction:column;gap:14px;position:relative;z-index:2;}
+    .perks li{display:flex;align-items:center;gap:14px;font-size:13px;color:rgba(255,255,255,.85);}
+    .perks li::before{content:'◆';color:rgba(255,255,255,.5);font-size:8px;flex-shrink:0;}
+    .left-panel .stat-row{display:flex;gap:32px;margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,.18);position:relative;z-index:2;}
+    .stat-row .s .n{font-family:var(--font-display);font-size:40px;color:#fff;display:block;line-height:1;}
+    .stat-row .s .l{font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55);}
+
+    .right-panel{background:#111;padding:80px 60px;display:flex;flex-direction:column;justify-content:center;}
+    .right-panel .eyebrow{font-size:10px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--crimson);margin-bottom:16px;display:block;}
+    .right-panel h1{font-family:var(--font-display);font-size:clamp(44px,4vw,64px);letter-spacing:.04em;color:#fff;line-height:.95;margin-bottom:12px;}
+    .right-panel .desc{font-size:14px;line-height:1.75;color:#888;margin-bottom:36px;max-width:400px;}
+    .nl-form{display:flex;flex-direction:column;gap:14px;max-width:400px;}
+    .nl-form label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#666;display:block;margin-bottom:5px;}
+    .nl-form input{width:100%;padding:14px 16px;background:#1a1a1a;border:1px solid #333;color:#fff;font-size:14px;font-family:var(--font-body);min-height:50px;transition:border-color .2s;}
+    .nl-form input:focus{border-color:var(--crimson);outline:none;}
+    .nl-form input::placeholder{color:#444;}
+    .nl-form select{width:100%;padding:14px 16px;background:#1a1a1a;border:1px solid #333;color:#888;font-size:13px;font-family:var(--font-body);min-height:50px;}
+    .nl-form select:focus{border-color:var(--crimson);outline:none;}
+    .nl-form .submit-btn{padding:16px 32px;background:var(--crimson);color:#fff;border:none;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;min-height:52px;transition:background .2s;}
+    .nl-form .submit-btn:hover{background:#9B0000;}
+    .nl-form .submit-btn:focus-visible{outline:3px solid #fff!important;outline-offset:3px!important;}
+    .privacy-note{font-size:11px;color:#444;margin-top:4px;}
+    .privacy-note a{color:#666;text-decoration:underline;}
+    .or-divider{display:flex;align-items:center;gap:12px;margin:28px 0;max-width:400px;}
+    .or-divider hr{flex:1;border:none;border-top:1px solid #222;}
+    .or-divider span{font-size:11px;color:#444;white-space:nowrap;}
+    .alt-links{display:flex;gap:12px;flex-wrap:wrap;max-width:400px;}
+    .alt-link{padding:12px 20px;border:1px solid #2a2a2a;color:#777;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:all .2s;}
+    .alt-link:hover{border-color:#555;color:#fff;}
+
+    @media(max-width:900px){
+      .page-wrap{grid-template-columns:1fr;}
+      .left-panel{padding:60px 24px 48px;}
+      .left-panel::before{font-size:140px;right:-20px;bottom:-30px;}
+      .right-panel{padding:48px 24px 64px;}
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="/" class="nav-logo"><img src="/waj-red-logo.png" alt="WAJ Magazine"/></a>
+    <a href="/blog" class="nav-back">← Back to WAJ</a>
+  </nav>
+
+  <main id="main-content">
+    <div class="page-wrap">
+
+      <!-- LEFT: Why Subscribe -->
+      <div class="left-panel">
+        <div class="issue-stack" aria-hidden="true">
+          <img src="/Cover_2_.png" alt=""/>
+          <img src="/Magazine_Cover.png" alt=""/>
+          <img src="/Spring20252.png" alt=""/>
+        </div>
+        <h2>10+ YEARS<br/>OF REAL NJ<br/>STORIES</h2>
+        <p class="ed">"The magazine New Jersey didn't know it needed."</p>
+        <ul class="perks">
+          <li>New issue announcements before anyone else</li>
+          <li>Event invites and presale access</li>
+          <li>Exclusive behind-the-scenes stories</li>
+          <li>Spotlights on NJ creatives, artists &amp; entrepreneurs</li>
+          <li>No spam — ever. Unsubscribe anytime.</li>
+        </ul>
+        <div class="stat-row" aria-label="WAJ Magazine audience stats">
+          <div class="s"><span class="n">15K+</span><span class="l">Monthly Readers</span></div>
+          <div class="s"><span class="n">42+</span><span class="l">Issues Published</span></div>
+          <div class="s"><span class="n">2014</span><span class="l">Founded in NJ</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="right-panel">
+        <span class="eyebrow">Free Newsletter</span>
+        <h1 id="subscribe-heading">JOIN THE<br/>WAJ INSIDER</h1>
+        <p class="desc">Get NJ culture, music, business, and community stories delivered to your inbox — from the magazine that's been covering the Garden State since 2014.</p>
+
+        <form class="nl-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you" aria-labelledby="subscribe-heading">
+          <input type="hidden" name="form-name" value="newsletter"/>
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field"/></label></p>
+          <div>
+            <label for="sub-name">First Name</label>
+            <input type="text" id="sub-name" name="name" placeholder="Your first name" autocomplete="given-name"/>
+          </div>
+          <div>
+            <label for="sub-email">Email Address <span aria-hidden="true" style="color:#7A0000;">*</span></label>
+            <input type="email" id="sub-email" name="email" placeholder="your@email.com" required autocomplete="email" aria-required="true"/>
+          </div>
+          <div>
+            <label for="sub-interest">What are you most interested in?</label>
+            <select id="sub-interest" name="interest">
+              <option value="">— Select one (optional) —</option>
+              <option value="music">Music &amp; Entertainment</option>
+              <option value="fashion">Fashion &amp; Style</option>
+              <option value="business">Business &amp; Entrepreneurship</option>
+              <option value="food">Food &amp; Dining</option>
+              <option value="culture">Culture &amp; Community</option>
+              <option value="sports">Sports &amp; Athletics</option>
+              <option value="everything">Everything — give me it all</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn">Subscribe Free →</button>
+          <p class="privacy-note">By subscribing you agree to our <a href="/privacy">Privacy Policy</a>. No spam. Unsubscribe any time.</p>
+        </form>
+
+        <div class="or-divider" aria-hidden="true"><hr/><span>OR EXPLORE NOW</span><hr/></div>
+        <div class="alt-links">
+          <a href="/issues" class="alt-link">📖 Browse Issues</a>
+          <a href="/blog" class="alt-link">✍ Read the Blog</a>
+          <a href="/events" class="alt-link">📅 See Events</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="/assets/js/waj-security.js" defer></script>
+</body>
+</html>
