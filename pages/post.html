@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="preconnect" href="https://www.googletagmanager.com"/>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title id="pageTitle">Loading… — WAJ Magazine</title>
+  <meta name="description" id="pageDesc" content="WAJ Magazine"/>
+  <meta property="og:title" id="ogTitle" content="WAJ Magazine"/>
+  <meta property="og:description" id="ogDesc" content="WAJ Magazine"/>
+  <meta property="og:image" id="ogImage" content="/waj-red-logo.png"/>
+    <!-- REPLACE XXXXXXXXXX with your actual Google Search Console verification code -->
+  <meta name="google-site-verification" content="0DzDXZJKmQt41ZaBz3R_sNYUJ8n9s6xCq3VNO1MmZ9E"/>
+  <link rel="icon" href="/waj-red-logo.png" type="image/png"/>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MBG1ZXVMHE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MBG1ZXVMHE');</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--crimson:#7A0000;--text:#1A1A1A;--text-muted:#555;--text-light:#888;--bg:#FFFFFF;--bg-alt:#F6F6F6;--border:#E0E0E0;--black:#0A0A0A;--white:#FFFFFF;--font-display:'Bebas Neue',sans-serif;--font-serif:'Playfair Display',serif;--font-body:'Montserrat',sans-serif;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--text);font-family:var(--font-body);}
+    a{text-decoration:none;color:var(--crimson);}
+
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:70px;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:2px solid var(--crimson);}
+    .nav-logo img{height:44px;}
+    .nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
+    .nav-links a{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--text-muted);}
+    .nav-links a:hover{color:var(--crimson);}
+    .nav-links .nav-ent{padding:8px 18px;background:var(--crimson);color:#fff;border-radius:2px;font-size:10px;}
+    .nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
+    .nav-hamburger span{display:block;width:24px;height:2px;background:#1A1A1A;border-radius:2px;}
+    @media(max-width:900px){.nav-hamburger{display:flex;}.nav-links{display:none!important;}}
+
+    .article-hero{padding:140px 24px 0;max-width:760px;margin:0 auto;}
+    .cat-tag{display:inline-block;background:var(--crimson);color:#fff;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:6px 14px;margin-bottom:20px;}
+    .article-hero h1{font-family:var(--font-serif);font-style:italic;font-weight:700;font-size:clamp(32px,5vw,52px);line-height:1.15;color:var(--text);margin-bottom:20px;}
+    .article-meta{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--text-muted);margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid var(--border);}
+    .article-meta strong{color:var(--text);}
+    .hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:0;}
+
+    .article-body{max-width:680px;margin:0 auto;padding:48px 24px 60px;}
+    .article-body p{font-size:17px;line-height:1.85;color:#2a2a2a;margin-bottom:22px;}
+    .article-body p:first-of-type{font-size:19px;}
+
+    .share-row{display:flex;align-items:center;gap:14px;padding:24px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:32px 0;}
+    .share-row span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#999;}
+    .share-btn{display:flex;align-items:center;justify-content:center;width:36px;height:36px;background:var(--bg-alt);border-radius:50%;cursor:pointer;transition:background .2s;}
+    .share-btn:hover{background:var(--crimson);}
+    .share-btn:hover svg{fill:#fff;}
+
+    .back-link{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--crimson);margin-bottom:32px;}
+
+    .not-found{max-width:600px;margin:160px auto;text-align:center;padding:0 24px;}
+    .not-found h1{font-family:var(--font-display);font-size:48px;letter-spacing:.04em;margin-bottom:16px;}
+    .not-found p{font-size:14px;color:var(--text-muted);margin-bottom:24px;}
+
+    .related-section{background:var(--bg-alt);padding:60px 24px;border-top:1px solid var(--border);}
+    .related-inner{max-width:1000px;margin:0 auto;}
+    .related-inner h3{font-family:var(--font-display);font-size:28px;letter-spacing:.04em;margin-bottom:24px;}
+    .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+    .related-card{background:#fff;border:1px solid var(--border);}
+    .related-card img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+    .related-card .body{padding:16px;}
+    .related-card h4{font-size:14px;font-weight:700;color:var(--text);line-height:1.4;}
+    .related-card .cat{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--crimson);margin-bottom:6px;display:block;}
+
+    footer{background:var(--black);border-top:3px solid var(--crimson);padding:40px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+    footer p{font-size:11px;color:#666;}
+    footer a.ent-link{font-size:11px;font-weight:700;letter-spacing:.1em;color:#ff6666;text-transform:uppercase;border:1px solid rgba(122,0,0,.4);padding:6px 14px;}
+
+    @media(max-width:700px){
+      nav{padding:0 20px;}
+      .article-hero{padding:110px 20px 0;}
+      .related-grid{grid-template-columns:1fr;}
+      footer{padding:32px 24px;flex-direction:column;align-items:flex-start;}
+    }
+  </style>
+
+  <script>
+  // Inject BlogPosting schema dynamically after post loads
+  function injectPostSchema(post) {
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": post.title,
+      "description": post.summary || post.title,
+      "image": post.image ? "https://wajmagazine.com" + post.image : "https://wajmagazine.com/assets/images/waj-red-logo.png",
+      "author": { "@type": "Person", "name": post.author || "WAJ Editorial" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WAJ Magazine",
+        "logo": { "@type": "ImageObject", "url": "https://wajmagazine.com/assets/images/waj-red-logo.png" }
+      },
+      "datePublished": post.date,
+      "mainEntityOfPage": { "@type": "WebPage", "@id": window.location.href },
+      "keywords": post.category + ", New Jersey, NJ culture, WAJ Magazine"
+    };
+    const el = document.createElement('script');
+    el.type = 'application/ld+json';
+    el.text = JSON.stringify(schema);
+    document.head.appendChild(el);
+  }
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4281210410485438" crossorigin="anonymous"></script>
+
+  <!-- ADA / WCAG 2.1 AA Compliance Styles -->
+  <style id="waj-ada">
+    /* Skip link */
+    .waj-skip-link {
+      position: absolute; top: -100px; left: 16px; z-index: 9999;
+      background: #7A0000; color: #fff; padding: 10px 18px;
+      font-size: 14px; font-weight: 700; border-radius: 0 0 4px 4px;
+      text-decoration: none; transition: top 0.15s;
+    }
+    .waj-skip-link:focus { top: 0; outline: 3px solid #fff; outline-offset: 2px; }
+
+    /* Visible focus rings for keyboard navigation */
+    *:focus-visible {
+      outline: 3px solid #7A0000 !important;
+      outline-offset: 3px !important;
+      border-radius: 2px;
+    }
+    /* Remove outline only for mouse clicks, keep for keyboard */
+    *:focus:not(:focus-visible) { outline: none; }
+
+    /* Ensure interactive elements have minimum 44×44px touch target */
+    .nav-links a, .mobile-nav-links li a, .btn-primary, .btn-outline,
+    .btn-white, .btn-rate, .download-kit, .btn-white-press {
+      min-height: 44px; display: inline-flex; align-items: center;
+    }
+    .nav-links a { min-height: 36px; } /* nav is 70px tall so this is fine */
+
+    /* High-contrast focus for dark backgrounds */
+    .hero *:focus-visible, .mission-section *:focus-visible,
+    .press-contact *:focus-visible, .advertise-strip *:focus-visible {
+      outline-color: #fff !important;
+    }
+
+    /* Visually hidden utility for screen-reader text */
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+
+    /* Audience bar charts — add visible labels */
+    .bar-row [aria-valuenow] { }
+
+    /* Newsletter section styling (injected on homepage) */
+    .waj-newsletter-strip {
+      background: #0A0A0A; border-top: 3px solid #7A0000; padding: 64px 60px;
+      text-align: center;
+    }
+    .waj-newsletter-strip h2 {
+      font-family: 'Bebas Neue', sans-serif; font-size: clamp(36px, 5vw, 60px);
+      letter-spacing: .04em; color: #fff; margin-bottom: 10px;
+    }
+    .waj-newsletter-strip p {
+      font-size: 14px; color: #aaa; margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto;
+    }
+    .waj-nl-form {
+      display: flex; gap: 0; max-width: 480px; margin: 0 auto;
+    }
+    .waj-nl-form input[type="email"] {
+      flex: 1; padding: 14px 18px; font-size: 14px; border: 1px solid #444;
+      border-right: none; background: #1a1a1a; color: #fff;
+      font-family: 'Montserrat', sans-serif; min-height: 50px;
+    }
+    .waj-nl-form input[type="email"]::placeholder { color: #666; }
+    .waj-nl-form input[type="email"]:focus-visible {
+      outline: 3px solid #7A0000 !important; outline-offset: 0 !important; z-index: 2; position: relative;
+    }
+    .waj-nl-form button {
+      padding: 14px 24px; background: #7A0000; color: #fff; border: none;
+      font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase;
+      cursor: pointer; white-space: nowrap; min-height: 50px; transition: background .2s;
+    }
+    .waj-nl-form button:hover { background: #9B0000; }
+    .waj-nl-form button:focus-visible { outline: 3px solid #fff !important; }
+    .waj-nl-privacy { font-size: 11px; color: #555; margin-top: 10px; }
+    .waj-nl-privacy a { color: #888; text-decoration: underline; }
+    @media(max-width:600px) {
+      .waj-newsletter-strip { padding: 48px 24px; }
+      .waj-nl-form { flex-direction: column; }
+      .waj-nl-form input[type="email"] { border-right: 1px solid #444; border-bottom: none; }
+    }
+  </style>
+  <style id="merch-nav-style">
+    .nav-merch-cta{background:#7A0000!important;color:#fff!important;padding:7px 16px!important;border-radius:2px!important;font-weight:700!important;letter-spacing:.06em!important;white-space:nowrap!important;display:inline-block!important;text-decoration:none!important}
+    .nav-merch-cta:hover{background:#5a0000!important;color:#fff!important;transform:translateY(-1px)!important}
+  </style>
+</head>
+<body>
+
+  <navaria-label="Main navigation" >
+    <a href="/" class="nav-logo"><img src="/waj-red-logo.png" alt="WAJ Magazine"/></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/issues">Issues</a></li>
+      <li><a href="/features">Features</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/shop">Shop</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="https://we-are-jersey-shop.fourthwall.com/" target="_blank" rel="noopener" class="nav-merch-cta" aria-label="Shop WAJ Merchandise (opens in new tab)">🛍 Shop Merch</a></li>
+      <li><a href="https://www.wearejerseyent.com" target="_blank" class="nav-ent">We Are Jersey ENT ↗</a></li>
+    </ul>
+    <button class="nav-hamburger" onclick="openMobileMenu()" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main id="main-content">
+  <div id="articleContainer">
+    <div style="text-align:center;padding:200px 20px;">
+      <div style="display:inline-block;width:36px;height:36px;border:3px solid #E0E0E0;border-top-color:#7A0000;border-radius:50%;animation:spin .8s linear infinite;"></div>
+    </div>
+  </div>
+</main>
+</main>
+
+  <footer>
+    <p>© 2026 WAJ Magazine / We Are Jersey Entertainment. All rights reserved. · <a href="/privacy" style="color:#888;text-decoration:underline;">Privacy Policy</a> · <a href="/terms" style="color:#888;text-decoration:underline;">Terms of Service</a></p>
+    <a href="https://www.wearejerseyent.com" target="_blank" class="ent-link">↗ We Are Jersey ENT</a>
+  </footer>
+
+  <div class="mobile-backdrop" id="mobileBackdrop" onclick="closeMobileMenu()"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <img src="/waj-red-logo.png" alt="WAJ Magazine"/>
+      <button class="mobile-close" onclick="closeMobileMenu()" aria-label="Close navigation menu">✕</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/issues">Issues</a></li>
+      <li><a href="/features">Features</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/shop">Shop</a></li>
+      <li><a href="/events">Events</a></li>
+      <li><a href="/advertise">Advertise</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/press">Press</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="https://we-are-jersey-shop.fourthwall.com/" target="_blank" rel="noopener" aria-label="Shop WAJ Merchandise (opens in new tab)">🛍 Shop Merch</a></li>
+        <li><a href="https://www.wearejerseyent.com" target="_blank" class="mobile-ent">We Are Jersey ENT ↗</a></li>
+    </ul>
+  </div>
+
+  <style>
+    @keyframes spin{to{transform:rotate(360deg);}}
+    /* Mid-article newsletter widget */
+    .article-nl-widget{background:#0A0A0A;border-left:4px solid #7A0000;padding:28px 32px;margin:36px 0;border-radius:0 4px 4px 0;}
+    .anl-inner{display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+    .anl-icon{font-size:28px;flex-shrink:0;}
+    .anl-copy{flex:1;min-width:200px;}
+    .anl-copy strong{display:block;font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;}
+    .anl-copy p{font-size:12px;color:#888;margin:0;}
+    .anl-form{display:flex;gap:0;flex-shrink:0;}
+    .anl-form input{padding:10px 14px;background:#1a1a1a;border:1px solid #333;color:#fff;font-size:13px;min-width:200px;min-height:42px;border-right:none;font-family:'Montserrat',sans-serif;}
+    .anl-form input::placeholder{color:#555;}
+    .anl-form input:focus{border-color:#7A0000;outline:none;}
+    .anl-form button{padding:10px 18px;background:#7A0000;color:#fff;border:none;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;white-space:nowrap;min-height:42px;transition:background .2s;}
+    .anl-form button:hover{background:#9B0000;}
+    .anl-form button:focus-visible{outline:3px solid #fff!important;outline-offset:2px!important;}
+    @media(max-width:600px){.anl-inner{flex-direction:column;gap:14px;}.anl-form{width:100%;}.anl-form input{flex:1;min-width:0;}}
+
+    .mobile-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:150;opacity:0;transition:opacity .25s;}
+    .mobile-backdrop.open{display:block;opacity:1;}
+    .mobile-drawer{position:fixed;top:0;right:0;bottom:0;width:280px;background:#fff;z-index:151;border-left:3px solid #7A0000;transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;}
+    .mobile-drawer.open{transform:translateX(0);}
+    .mobile-drawer-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #E0E0E0;}
+    .mobile-drawer-header img{height:38px;}
+    .mobile-close{background:none;border:none;font-size:22px;color:#888;cursor:pointer;padding:4px;}
+    .mobile-nav-links{list-style:none;padding:16px 0;flex:1;overflow-y:auto;}
+    .mobile-nav-links li a{display:block;padding:14px 24px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#555;border-bottom:1px solid #F0F0F0;text-decoration:none;}
+    .mobile-nav-links li a.mobile-ent{margin:16px 20px 0;display:block;text-align:center;padding:13px;background:#7A0000;color:#fff;border-bottom:none;}
+  </style>
+
+  <script>
+    function openMobileMenu(){document.getElementById('mobileDrawer').classList.add('open');document.getElementById('mobileBackdrop').classList.add('open');document.body.style.overflow='hidden';}
+    function closeMobileMenu(){document.getElementById('mobileDrawer').classList.remove('open');document.getElementById('mobileBackdrop').classList.remove('open');document.body.style.overflow='';}
+    document.addEventListener('keydown', e=>{if(e.key==='Escape')closeMobileMenu();});
+
+    function formatDate(str){
+      return new Date(str + 'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+    }
+
+    function paragraphs(content){
+      return content.split(/\n\s*\n/).filter(p=>p.trim()).map(p=>`<p>${p.trim()}</p>`).join('');
+    }
+
+    function renderNotFound(){
+      document.getElementById('articleContainer').innerHTML = `
+        <div class="not-found">
+          <h1>404</h1>
+          <p>We couldn't find that post. It may have been moved or removed.</p>
+          <a href="/blog" style="display:inline-block;padding:13px 32px;background:#7A0000;color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;">Back to Blog</a>
+        </div>`;
+    }
+
+
+    // ── MID-ARTICLE NEWSLETTER WIDGET ──────────────────────────────────────
+    const NL_HTML = `
+      <div class="article-nl-widget" aria-label="Newsletter signup">
+        <div class="anl-inner">
+          <div class="anl-icon" aria-hidden="true">📬</div>
+          <div class="anl-copy">
+            <strong>Get WAJ in your inbox</strong>
+            <p>New issues, events, and NI stories — no spam.</p>
+          </div>
+          <form class="anl-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+            <input type="hidden" name="form-name" value="newsletter"/>
+            <p style="display:none;"><label>Don't fill this out: <input name="bot-field"/></label></p>
+            <label for="anl-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Email address</label>
+            <input type="email" id="anl-email" name="email" placeholder="your@email.com" required autocomplete="email" aria-required="true"/>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>`;
+
+    function injectNLWidget(container) {
+      const paras = container.querySelectorAll('p');
+      if (paras.length >= 3) {
+        const wrapper = document.createElement('div');
+        wrapper.innerHTML = NL_HTML;
+        paras[2].insertAdjacentElement('afterend', wrapper.firstElementChild);
+      }
+    }
+
+    function renderArticle(post, allPosts){
+      document.getElementById('pageTitle').textContent = post.title + ' — WAJ Magazine';
+      document.getElementById('pageDesc').setAttribute('content', post.summary || '');
+      document.getElementById('ogTitle').setAttribute('content', post.title);
+      document.getElementById('ogDesc').setAttribute('content', post.summary || '');
+      document.getElementById('ogImage').setAttribute('content', post.image || '/waj-red-logo.png');
+
+      const related = allPosts.filter(p => p.slug !== post.slug && p.category === post.category).slice(0,3);
+      const relatedHtml = related.length ? `
+        <div class="related-section">
+          <div class="related-inner">
+            <h3>More in ${post.category}</h3>
+            <div class="related-grid">
+              ${related.map(r => `
+                <a href="/post?slug=${r.slug}" class="related-card" style="display:block;">
+                  <img src="${r.image}" alt="${r.title}" onerror="this.style.display='none'"/>
+                  <div class="body">
+                    <span class="cat">${r.category}</span>
+                    <h4>${r.title}</h4>
+                  </div>
+                </a>
+              `).join('')}
+            </div>
+          </div>
+        </div>` : '';
+
+      document.getElementById('articleContainer').innerHTML = `
+        <div class="article-hero">
+          <a href="/blog" class="back-link">← Back to Blog</a>
+          <span class="cat-tag">${post.category}</span>
+          <h1>${post.title}</h1>
+          <div class="article-meta">
+            <strong>${post.author}</strong> · ${formatDate(post.date)}
+          </div>
+        </div>
+        ${post.image ? `<img src="${post.image}" alt="${post.title}" class="hero-img" onerror="this.style.display='none'"/>` : ''}
+        <div class="article-body">
+          ${paragraphs(post.content)}
+          <div class="share-row">
+            <span>Share:</span>
+            <a class="share-btn" href="https://twitter.com/intent/tweet?url=${encodeURIComponent(window.location.href)}&text=${encodeURIComponent(post.title)}" target="_blank" title="Share on Twitter/X">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#555"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}" target="_blank" title="Share on Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#555"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+            </a>
+            <a class="share-btn" href="javascript:void(0)" onclick="navigator.clipboard.writeText(window.location.href);this.querySelector('svg').style.fill='#7A0000';" title="Copy Link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#555"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7C4.24 7 2 9.24 2 12s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+            </a>
+          </div>
+        </div>
+        ${relatedHtml}
+      `;
+      // Inject newsletter widget after 3rd paragraph
+      const artBody = document.querySelector('.article-body');
+      if (artBody) injectNLWidget(artBody);
+    }
+
+    // ── LOAD POST ──
+    (function(){
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('slug');
+      if (!slug) { renderNotFound(); return; }
+
+      fetch('/content/posts.json?t=' + Date.now())
+        .then(r => r.json())
+        .then(data => {
+          const posts = data.posts || [];
+          const post = posts.find(p => p.slug === slug);
+          if (!post) { renderNotFound(); return; }
+          renderArticle(post, posts);
+        })
+        .catch(() => renderNotFound());
+    })();
+  </script>
+  <script src="/assets/js/waj-security.js" defer></script>
+</body>
+</html>
