@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <!-- REPLACE: Title, description, event-specific details below -->
+  <title>WAJ Magazine Event | We Are Jersey Entertainment</title>
+  <meta name="description" content="Join WAJ Magazine for an exclusive New Jersey event. Register now to secure your spot."/>
+  <meta property="og:title" content="WAJ Magazine Event"/>
+  <meta property="og:description" content="Join WAJ Magazine for an exclusive New Jersey event."/>
+  <meta property="og:image" content="https://wajmagazine.com/Magazine_Cover.png"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://wajmagazine.com/events"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="canonical" href="https://wajmagazine.com/events"/>
+    <!-- REPLACE XXXXXXXXXX with your actual Google Search Console verification code -->
+  <meta name="google-site-verification" content="0DzDXZJKmQt41ZaBz3R_sNYUK8n9s6xCq3VNO1MmZ9E"/>
+  <link rel="icon" href="/waj-red-logo.png" type="image/png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MBG1ZXVMHE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MBG1ZXVMHE');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "WAJ Magazine Event",
+    "startDate": "2026-01-01T19:00",
+    "endDate": "2026-01-01T23:00",
+    "location": {
+      "@type": "Place",
+      "name": "VENUE NAME",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "STREET",
+        "addressLocality": "CITY",
+        "addressRegion": "NJ",
+        "postalCode": "00000",
+        "addressCountry": "US"
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "We Are Jersey Entertainment",
+      "url": "https://wajmagazine.com"
+    },
+    "image": "https://wajmagazine.com/Magazine_Cover.png",
+    "description": "Join WAJ Magazine for an exclusive New Jersey event."
+  }
+  </script>
+  <style>
+    :root{--crimson:#7A0000;--black:#0A0A0A;--white:#fff;--border:#E0E0E0;--font-display:'Bebas Neue',sans-serif;--font-body:'Montserrat',sans-serif;--font-ed:'Playfair Display',serif;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--black);color:var(--white);font-family:var(--font-body);}
+    a{text-decoration:none;color:inherit;}
+    img{max-width:100%;height:auto;display:block;}
+    *:focus-visible{outline:3px solid var(--crimson)!important;outline-offset:3px!important;}
+
+    /* NAV */
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:70px;background:rgba(10,10,10,.97);border-bottom:2px solid var(--crimson);}
+    .nav-logo img{height:44px;}
+    .nav-links{display:flex;gap:28px;list-style:none;}
+    .nav-links a{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#888;transition:color .2s;}
+    .nav-links a:hover{color:#fff;}
+
+    /* HERO */
+    .event-hero{min-height:90vh;padding-top:70px;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;}
+    .hero-visual{background:#111;position:relative;overflow:hidden;}
+    .hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center;}
+    .hero-visual .hero-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(10,10,10,0) 0%,rgba(10,10,10,.4) 100%);}
+    .hero-content{display:flex;flex-direction:column;justify-content:center;padding:80px 60px;background:var(--black);}
+    .event-tag{display:inline-block;background:var(--crimson);color:#fff;font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:6px 14px;margin-bottom:24px;}
+    .event-hero h1{font-family:var(--font-display);font-size:clamp(52px,6vw,88px);letter-spacing:.03em;line-height:.92;color:#fff;margin-bottom:20px;}
+    .event-hero .ed-sub{font-family:var(--font-ed);font-style:italic;font-size:18px;color:#aaa;margin-bottom:36px;}
+    .event-meta{display:flex;flex-direction:column;gap:12px;margin-bottom:40px;}
+    .meta-item{display:flex;align-items:center;gap:12px;}
+    .meta-icon{width:36px;height:36px;border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;}
+    .meta-text{font-size:13px;color:#aaa;}
+    .meta-text strong{display:block;font-size:12px;font-weight:700;color:#fff;margin-bottom:1px;}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
+    .btn-red{display:inline-block;padding:14px 32px;background:var(--crimson);color:#fff;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:background .2s;}
+    .btn-red:hover{background:#9B0000;}
+    .btn-out{display:inline-block;padding:14px 32px;border:1px solid rgba(255,255,255,.2);color:#aaa;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:all .2s;}
+    .btn-out:hover{border-color:#fff;color:#fff;}
+
+    /* DETAILS SECTION */
+    .event-details{max-width:1100px;margin:0 auto;padding:80px 60px;display:grid;grid-template-columns:2fr 1fr;gap:60px;}
+    .about-section h2{font-family:var(--font-display);font-size:48px;letter-spacing:.04em;color:#fff;margin-bottom:20px;}
+    .about-section p{font-size:14px;line-height:1.85;color:#aaa;margin-bottom:16px;}
+    .about-section h3{font-family:var(--font-display);font-size:32px;letter-spacing:.04em;color:#fff;margin:32px 0 16px;}
+    .lineup-list{list-style:none;display:flex;flex-direction:column;gap:12px;}
+    .lineup-list li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:13px;color:#aaa;}
+    .lineup-list li::before{content:'◆';color:var(--crimson);font-size:8px;}
+
+    /* TICKET BOX */
+    .ticket-box{background:#111;border:1px solid rgba(255,255,255,.08);padding:32px;position:sticky;top:88px;align-self:start;}
+    .ticket-box h3{font-family:var(--font-display);font-size:36px;letter-spacing:.04em;color:#fff;margin-bottom:8px;}
+    .ticket-box .price{font-size:40px;font-weight:900;color:#fff;margin-bottom:4px;}
+    .ticket-box .price span{font-size:16px;font-weight:400;color:#555;}
+    .ticket-box .tiers{display:flex;flex-direction:column;gap:10px;margin:20px 0;}
+    .tier{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid rgba(255,255,255,.08);cursor:pointer;transition:border-color .2s;}
+    .tier.selected{border-color:var(--crimson);}
+    .tier:hover{border-color:rgba(255,255,255,.25);}
+    .tier-name{font-size:12px;font-weight:700;color:#fff;}
+    .tier-price{font-size:12px;color:#aaa;}
+    .ticket-box .register-btn{width:100%;padding:16px;background:var(--crimson);color:#fff;border:none;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;margin-top:8px;transition:background .2s;}
+    .ticket-box .register-btn:hover{background:#9B0000;}
+    .ticket-box .or{text-align:center;font-size:11px;color:#444;margin:14px 0;}
+    .ticket-box .free-link{display:block;text-align:center;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#555;transition:color .2s;}
+    .ticket-box .free-link:hover{color:#fff;}
+
+    /* REGISTRATION FORM */
+    .reg-section{background:#111;border-top:1px solid rgba(255,255,255,.07);padding:80px 60px;}
+    .reg-inner{max-width:700px;margin:0 auto;}
+    .reg-inner h2{font-family:var(--font-display);font-size:56px;letter-spacing:.04em;color:#fff;margin-bottom:8px;}
+    .reg-inner .sub{font-size:14px;color:#888;margin-bottom:36px;}
+    .reg-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    .reg-form .full{grid-column:1/-1;}
+    .reg-form label{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#555;display:block;margin-bottom:5px;}
+    .reg-form input,.reg-form select,.reg-form textarea{width:100%;padding:13px 16px;background:#1a1a1a;border:1px solid #2a2a2a;color:#fff;font-size:13px;font-family:var(--font-body);min-height:48px;transition:border-color .2s;}
+    .reg-form input:focus,.reg-form select:focus,.reg-form textarea:focus{border-color:var(--crimson);outline:none;}
+    .reg-form input::placeholder,.reg-form textarea::placeholder{color:#444;}
+    .reg-form textarea{min-height:80px;resize:vertical;}
+    .reg-form .submit-btn{grid-column:1/-1;padding:16px;background:var(--crimson);color:#fff;border:none;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background .2s;min-height:52px;}
+    .reg-form .submit-btn:hover{background:#9B0000;}
+    .privacy-note{font-size:11px;color:#444;margin-top:12px;}
+    .privacy-note a{color:#666;text-decoration:underline;}
+
+    /* SPONSOR STRIP */
+    .sponsor-strip{padding:60px;border-top:1px solid rgba(255,255,255,.07);text-align:center;}
+    .sponsor-strip h3{font-size:10px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:#333;margin-bottom:28px;}
+    .sponsor-strip p{font-size:13px;color:#555;max-width:500px;margin:16px auto 0;}
+    .sponsor-strip a{color:var(--crimson);text-decoration:underline;}
+
+    /* FOOTER */
+    footer{padding:32px 60px;border-top:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+    footer img{height:32px;}
+    footer p{font-size:11px;color:#444;}
+    footer a{color:#555;text-decoration:underline;}
+    .social-row{display:flex;gap:8px;}
+    .social-row a{width:34px;height:34px;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#555;transition:all .2s;}
+    .social-row a:hover{border-color:var(--crimson);color:#fff;}
+
+    @media(max-width:1024px){.event-details{grid-template-columns:1fr;padding:60px 24px;}.ticket-box{position:static;}}
+    @media(max-width:768px){.event-hero{grid-template-columns:1fr;}.hero-visual{height:280px;}.hero-content{padding:48px 24px;}.reg-section{padding:60px 24px;}.reg-form{grid-template-columns:1fr;}.sponsor-strip{padding:40px 24px;}footer{padding:28px 24px;flex-direction:column;text-align:center;}}
+    @media(max-width:600px){nav{padding:0 20px;}.nav-links{display:none;}}
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="waj-skip-link" style="position:absolute;top:-100px;left:0;z-index:999;padding:12px 20px;background:var(--crimson);color:#fff;font-size:12px;font-weight:700;text-decoration:none;transition:top .2s;" onfocus="this.style.top='0'" onblur="this.style.top='-100px'">Skip to main content</a>
+
+  <nav aria-label="Main navigation">
+    <a href="/" class="nav-logo"><img src="/waj-red-logo.png" alt="WAJ Magazine — Home"/></a>
+    <ul class="nav-links">
+      <li><a href="/issues">Issues</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/events">Events</a></li>
+      <li><a href="/advertise">Advertise</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ── HERO ── -->
+    <section class="event-hero" aria-labelledby="event-title">
+      <div class="hero-visual" aria-hidden="true">
+        <!-- REPLACE: swap src with your event flyer/banner image -->
+        <img src="/Magazine_Cover.png" alt=""/>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <span class="event-tag"><!-- REPLACE: e.g. "WAJ Live" or "Release Party" -->WAJ Magazine Presents</span>
+        <h1 id="event-title"><!-- REPLACE: EVENT TITLE -->EVENT<br/>TITLE HERE</h1>
+        <p class="ed-sub"><!-- REPLACE: tagline -->New Jersey's premier cultural experience</p>
+        <div class="event-meta" aria-label="Event details">
+          <div class="meta-item">
+            <div class="meta-icon" aria-hidden="true">📅</div>
+            <div class="meta-text">
+              <strong>Date</strong>
+              <!-- REPLACE: event date -->
+              Saturday, January 1, 2027
+            </div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-icon" aria-hidden="true">🕗</div>
+            <div class="meta-text">
+              <strong>Time</strong>
+              <!-- REPLACE: start and end time -->
+              7:00 PM – 11:00 PM EST
+            </div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-icon" aria-hidden="true">📍</div>
+            <div class="meta-text">
+              <strong>Location</strong>
+              <!-- REPLACE: venue name and city -->
+              Venue Name, City, NJ
+            </div>
+          </div>
+        </div>
+        <div class="cta-row">
+          <a href="#register" class="btn-red">Register Now</a>
+          <a href="#about" class="btn-out">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── DETAILS + TICKET BOX ── -->
+    <div class="event-details">
+
+      <article id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">ABOUT THE EVENT</h2>
+        <!-- REPLACE: full event description -->
+        <p>Describe the event in 2–3 paragraphs. Who is it for? What will happen? What makes it special for the New Jersey community?</p>
+        <p>Add details about the experience: performers, featured guests, vendors, activations, food, drinks, etc.</p>
+        <p>Add any important notes: age restrictions, dress code, photography policy, etc.</p>
+
+        <h3>FEATURED LINEUP</h3>
+        <ul class="lineup-list" aria-label="Event lineup">
+          <!-- REPLACE with real lineup items -->
+          <li>Performer / Guest / Speaker Name</li>
+          <li>Performer / Guest / Speaker Name</li>
+          <li>Performer / Guest / Speaker Name</li>
+          <li>Performer / Guest / Speaker Name</li>
+        </ul>
+      </article>
+
+      <!-- TICKET BOX -->
+      <aside class="ticket-box" aria-labelledby="ticket-heading">
+        <h3 id="ticket-heading">GET TICKETS</h3>
+        <p class="price"><!-- REPLACE: price -->$25<span> / person</span></p>
+        <div class="tiers" role="radiogroup" aria-label="Ticket tiers">
+          <div class="tier selected" role="radio" aria-checked="true" tabindex="0">
+            <span class="tier-name">General Admission</span>
+            <span class="tier-price">$25</span>
+          </div>
+          <div class="tier" role="radio" aria-checked="false" tabindex="0">
+            <span class="tier-name">VIP</span>
+            <span class="tier-price">$75</span>
+          </div>
+        </div>
+        <!-- REPLACE: link to Eventbrite, Ticketmaster, or registration form below -->
+        <button class="register-btn" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Reserve Your Spot</button>
+        <div class="or">or</div>
+        <a href="/contact" class="free-link">Contact us for group rates</a>
+      </aside>
+    </div>
+
+    <!-- ── REGISTRATION FORM ── -->
+    <section class="reg-section" id="register" aria-labelledby="reg-heading">
+      <div class="reg-inner">
+        <h2 id="reg-heading">REGISTER NOW</h2>
+        <p class="sub">Fill out the form below to secure your spot. We'll send you event details and updates.</p>
+        <form class="reg-form" name="event-registration" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+          <input type="hidden" name="form-name" value="event-registration"/>
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field"/></label></p>
+          <!-- REPLACE: update event name in hidden field -->
+          <input type="hidden" name="event" value="WAJ Event"/>
+          <div>
+            <label for="reg-fname">First Name <span style="color:#7A0000;" aria-hidden="true">*</span></label>
+            <input type="text" id="reg-fname" name="first_name" placeholder="First name" required autocomplete="given-name" aria-required="true"/>
+          </div>
+          <div>
+            <label for="reg-lname">Last Name <span style="color:#7A0000;" aria-hidden="true">*</span></label>
+            <input type="text" id="reg-lname" name="last_name" placeholder="Last name" required autocomplete="family-name" aria-required="true"/>
+          </div>
+          <div class="full">
+            <label for="reg-email">Email Address <span style="color:#7A0000;" aria-hidden="true">*</span></label>
+            <input type="email" id="reg-email" name="email" placeholder="your@email.com" required autocomplete="email" aria-required="true"/>
+          </div>
+          <div>
+            <label for="reg-phone">Phone Number</label>
+            <input type="tel" id="reg-phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel"/>
+          </div>
+          <div>
+            <label for="reg-ticket">Ticket Type</label>
+            <select id="reg-ticket" name="ticket_type">
+              <option value="">Select ticket type</option>
+              <option value="general">General Admission — $25</option>
+              <option value="vip">VIP — $75</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="reg-notes">Questions or Notes</label>
+            <textarea id="reg-notes" name="notes" placeholder="Any questions, dietary restrictions, accessibility needs, etc."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Submit Registration →</button>
+        </form>
+        <p class="privacy-note">By submitting this form you agree to our <a href="/privacy">Privacy Policy</a>. We will never sell your information.</p>
+      </div>
+    </section>
+
+    <!-- ── SPONSOR / PARTNER STRIP ── -->
+    <section class="sponsor-strip" aria-labelledby="sponsor-heading">
+      <h3 id="sponsor-heading">OUR EVENT SPONSORS</h3>
+      <!-- REPLACE: add sponsor logos here as <img> tags with alt text -->
+      <!-- Example: <img src="/sponsors/sponsor-logo.png" alt="Sponsor Name" style="height:40px;display:inline-block;margin:0 20px;opacity:.6;"/> -->
+      <p>Interested in sponsoring this event? <a href="/advertise">View our sponsorship packages →</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="/"><img src="/waj-red-logo.png" alt="WAJ Magazine"/></a>
+    <p>© 2026 WAJ Magazine / We Are Jersey Entertainment · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
+    <div class="social-row" aria-label="Follow WAJ Magazine">
+      <a href="https://www.instagram.com/wajmagazine" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+      <a href="https://twitter.com/wearejerseyent" target="_blank" rel="noopener" aria-label="Twitter/X">TW</a>
+      <a href="https://www.tiktok.com/@wajmagazine" target="_blank" rel="noopener" aria-label="TikTok">TK</a>
+      <a href="https://www.facebook.com/wajmagazine/" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+    </div>
+  </footer>
+  <script src="/assets/js/waj-security.js" defer></script>
+</body>
+</html>
