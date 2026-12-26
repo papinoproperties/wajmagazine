@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="preconnect" href="https://www.googletagmanager.com"/>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Get Featured in WAJ Magazine | Submit Your Story</title>
+  <meta name="description" content="Apply to be featured in WAJ Magazine. Merit-based selection, no payment required. We feature NJ artists, entrepreneurs, athletes, and community leaders."/>
+  <meta property="og:title" content="Get Featured in WAJ Magazine | Submit Your Story"/>
+  <meta property="og:description" content="Apply to be featured in WAJ Magazine. Merit-based selection, no payment required. We feature NJ artists, entrepreneurs, athletes, and community leaders."/>
+  <link rel="icon" href="/assets/images/waj-red-logo.png" type="image/png"/>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MBG1ZXVMHE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MBG1ZXVMHE');</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{
+      --crimson:#7A0000; --text:#1A1A1A; --text-muted:#555; --text-light:#888;
+      --bg:#FFFFFF; --bg-alt:#F6F6F6; --border:#E0E0E0; --black:#0A0A0A;
+      --white:#FFFFFF; --font-display:'Bebas Neue',sans-serif;
+      --font-serif:'Playfair Display',serif; --font-body:'Montserrat',sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--text);font-family:var(--font-body);}
+    a{text-decoration:none;color:var(--crimson);}
+
+    /* ── NAV ── */
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:70px;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:2px solid var(--crimson);}
+    .nav-logo img{height:44px;display:block;}
+    .nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
+    .nav-links a{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--text-muted);transition:color .2s;}
+    .nav-links a:hover,.nav-links a.active{color:var(--crimson);}
+    .nav-links .nav-ent{padding:8px 18px;background:var(--crimson);color:#fff;border-radius:2px;font-size:10px;}
+    .nav-links .nav-ent:hover{background:#9B0000;color:#fff;}
+    .nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
+    .nav-hamburger span{display:block;width:24px;height:2px;background:#1A1A1A;border-radius:2px;}
+    @media(max-width:900px){.nav-hamburger{display:flex;}.nav-links{display:none!important;}}
+
+    /* ── HERO ── */
+    .features-hero{
+      padding:130px 60px 80px;
+      background:var(--black);
+      position:relative; overflow:hidden;
+      border-bottom:3px solid var(--crimson);
+    }
+    .features-hero::before{
+      content:''; position:absolute; inset:0;
+      background:url('../assets/images/Cover_2_.png') center 25%/cover no-repeat;
+      opacity:0.12;
+    }
+    .hero-inner{position:relative;z-index:1;max-width:760px;}
+    .hero-eyebrow{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--crimson);border:1px solid var(--crimson);padding:6px 14px;margin-bottom:20px;}
+    .hero-inner h1{font-family:var(--font-display);font-size:clamp(56px,8vw,100px);letter-spacing:.04em;color:#fff;line-height:.95;margin-bottom:20px;}
+    .hero-inner p{font-size:15px;line-height:1.85;color:#aaa;max-width:560px;margin-bottom:32px;}
+    .merit-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(122,0,0,.25);border:1px solid rgba(122,0,0,.5);padding:12px 20px;}
+    .merit-badge svg{flex-shrink:0;}
+    .merit-badge span{font-size:12px;font-weight:700;color:#fff;letter-spacing:.08em;}
+
+    /* ── HOW IT WORKS ── */
+    .how-section{padding:80px 60px;background:var(--bg-alt);border-bottom:1px solid var(--border);}
+    .section-header{display:flex;align-items:center;gap:20px;margin-bottom:48px;}
+    .section-header h2{font-family:var(--font-display);font-size:clamp(36px,4vw,52px);letter-spacing:.04em;color:var(--text);white-space:nowrap;}
+    .section-header .line{flex:1;height:1px;background:var(--border);}
+    .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+    .step-card{background:#fff;border:1px solid var(--border);padding:28px 24px;position:relative;}
+    .step-num{font-family:var(--font-display);font-size:64px;letter-spacing:.02em;color:var(--border);line-height:1;margin-bottom:12px;}
+    .step-card h3{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:8px;}
+    .step-card p{font-size:13px;color:var(--text-muted);line-height:1.7;}
+
+    /* ── CATEGORIES ── */
+    .cat-section{padding:80px 60px;border-bottom:1px solid var(--border);}
+    .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;}
+    .cat-item{display:flex;align-items:flex-start;gap:14px;padding:20px;background:var(--bg-alt);border:1px solid var(--border);}
+    .cat-dot{width:10px;height:10px;border-radius:50%;background:var(--crimson);flex-shrink:0;margin-top:4px;}
+    .cat-item h4{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:4px;}
+    .cat-item p{font-size:12px;color:var(--text-muted);line-height:1.65;}
+
+    /* ── FORM ── */
+    .form-section{padding:80px 60px;background:var(--black);border-bottom:3px solid var(--crimson);}
+    .form-inner{max-width:800px;margin:0 auto;}
+    .form-section .section-header h2{color:#fff;}
+    .form-section .section-header .line{background:rgba(255,255,255,.12);}
+    .form-section p.intro{font-size:14px;color:#aaa;line-height:1.8;margin-bottom:40px;max-width:600px;}
+
+    /* Success state */
+    #feature-success{display:none;text-align:center;padding:60px 0;}
+    #feature-success .check{width:64px;height:64px;background:var(--crimson);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;}
+    #feature-success h3{font-family:var(--font-display);font-size:44px;letter-spacing:.04em;color:#fff;margin-bottom:10px;}
+    #feature-success p{font-size:14px;color:#aaa;line-height:1.75;}
+
+    /* Form fields */
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    .form-group{margin-bottom:20px;}
+    .form-group label{display:block;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#aaa;margin-bottom:7px;}
+    .form-group input,.form-group select,.form-group textarea{
+      width:100%;background:#1A1A1A;border:1px solid #333;color:#fff;
+      font-family:var(--font-body);font-size:13px;line-height:1.6;
+      padding:13px 16px;outline:none;transition:border-color .2s;
+      -webkit-appearance:none;
+    }
+    .form-group select{cursor:pointer;}
+    .form-group select option{background:#1A1A1A;color:#fff;}
+    .form-group input::placeholder,.form-group textarea::placeholder{color:#555;}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--crimson);}
+    .form-group textarea{resize:vertical;}
+    .char-count{font-size:10px;color:#555;text-align:right;margin-top:4px;}
+
+    .merit-notice{background:rgba(122,0,0,.15);border:1px solid rgba(122,0,0,.4);padding:16px 20px;margin-bottom:28px;display:flex;align-items:flex-start;gap:12px;}
+    .merit-notice svg{flex-shrink:0;margin-top:2px;}
+    .merit-notice p{font-size:12px;color:#aaa;line-height:1.7;}
+    .merit-notice strong{color:#fff;}
+
+    .btn-submit-feature{display:inline-block;padding:16px 48px;background:var(--crimson);color:#fff;font-family:var(--font-display);font-size:22px;letter-spacing:.1em;cursor:pointer;border:none;transition:background .2s;width:100%;text-align:center;}
+    .btn-submit-feature:hover{background:#9B0000;}
+    .btn-submit-feature:disabled{background:#444;cursor:not-allowed;}
+
+    /* ── PAST FEATURES ── */
+    .past-section{padding:80px 60px;border-bottom:1px solid var(--border);}
+    .covers-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px;}
+    .covers-strip img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;filter:brightness(.92);transition:all .3s;}
+    .covers-strip img:hover{filter:brightness(1);transform:scale(1.03);}
+
+    /* ── FOOTER ── */
+    footer{background:var(--black);border-top:3px solid var(--crimson);padding:40px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+    footer p{font-size:11px;color:#666;}
+    footer a.ent-link{font-size:11px;font-weight:700;letter-spacing:.1em;color:#ff6666;text-transform:uppercase;border:1px solid rgba(122,0,0,.4);padding:6px 14px;}
+
+    @media(max-width:900px){
+      nav{padding:0 20px;}
+      .features-hero,.how-section,.cat-section,.form-section,.past-section{padding-left:24px;padding-right:24px;}
+      .steps-grid{grid-template-columns:1fr 1fr;}
+      .cat-grid{grid-template-columns:1fr;}
+      .form-row{grid-template-columns:1fr;}
+      .covers-strip{grid-template-columns:repeat(3,1fr);}
+      footer{padding:32px 24px;flex-direction:column;align-items:flex-start;gap:12px;}
+    }
+    @media(max-width:500px){
+      .steps-grid{grid-template-columns:1fr;}
+      .covers-strip{grid-template-columns:repeat(2,1fr);}
+    }
+  </style>
+
+  <style id="focal-fix">
+    img[src*="Cover_2_.png"] { object-position: 25% 45% !important; }
+    img[src*="Magazine_Cover.png"] { object-position: 50% 22% !important; }
+    img[src*="spring2025.png"] { object-position: 55% 18% !important; }
+    img[src*="Spring20252.png"] { object-position: 50% 12% !important; }
+    img[src*="winterSpring2023.png"] { object-position: 50% 18% !important; }
+    img[src*="Spring2023.png"] { object-position: 50% 22% !important; }
+    img[src*="fall2023.png"] { object-position: 50% 18% !important; }
+    img[src*="fall2022.png"] { object-position: 50% 18% !important; }
+    img[src*="summer_2022.png"] { object-position: 50% 15% !important; }
+    img[src*="jan2022.png"] { object-position: 50% 22% !important; }
+    img[src*="jan2021.png"] { object-position: 50% 22% !important; }
+    img[src*="Nov2020.png"] { object-position: 50% 18% !important; }
+  
+    /* ── CAPTCHA SPAM PROTECTION ── */
+    .captcha-row {
+      display: flex !important;
+      align-items: center;
+      gap: 14px;
+      background: #FBF5F5;
+      border: 1px solid #E0C0C0;
+      border-left: 4px solid #7A0000;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .captcha-question { font-size: 14px; font-weight: 700; color: #1A1A1A; white-space: nowrap; }
+    .captcha-input {
+      width: 80px; padding: 9px 12px;
+      border: 2px solid #7A0000; font-size: 16px; font-weight: 700;
+      text-align: center; font-family: inherit; outline: none; background: #fff;
+    }
+    .captcha-input.error { border-color: #cc0000; background: #FFF0F0; animation: shake .3s; }
+    .captcha-label { font-size: 11px; color: #7A0000; font-weight: 600; }
+    @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }
+    .captcha-question{font-size:13px;font-weight:700;color:#1A1A1A;white-space:nowrap;}
+    .captcha-input{width:80px;padding:8px 12px;border:2px solid #E0E0E0;font-size:14px;font-weight:700;text-align:center;font-family:var(--font-body,sans-serif);outline:none;}
+    .captcha-input:focus{border-color:#7A0000;}
+    .captcha-input.error{border-color:#cc0000;background:#FFF0F0;}
+    .captcha-label{font-size:11px;color:#888;margin-top:2px;}
+  </style>
+  <link rel="canonical" href="https://wajmagazine.com/features"/>
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "WAJ Magazine",
+    "url": "https://wajmagazine.com",
+    "logo": "https://wajmagazine.com/assets/images/waj-red-logo.png",
+    "foundingDate": "2014",
+    "description": "New Jersey's leading independent culture magazine featuring creatives, entrepreneurs, athletes, and community voices since 2014.",
+    "address": { "@type": "PostalAddress", "addressRegion": "NJ", "addressCountry": "US" },
+    "sameAs": [
+      "https://www.instagram.com/wajmagazine",
+      "https://www.facebook.com/wajmagazine/",
+      "https://twitter.com/wearejerseyent",
+      "https://www.tiktok.com/@wajmagazine",
+      "https://www.youtube.com/wearejersey"
+    ],
+    "contactPoint": { "@type": "ContactPoint", "email": "magazine@wearejerseyent.com", "contactType": "editorial" },
+    "parentOrganization": { "@type": "Organization", "name": "We Are Jersey ENT LLC", "url": "https://www.wearejerseyent.com", "sameAs": ["https://www.wikidata.org/wiki/Q141844432"] }
+  }]
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there a fee to be featured in WAJ Magazine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WAJ Magazine's feature selection is entirely merit-based. There is no fee to submit and no payment required to be featured. Our editorial team selects features based on your story, your impact, and your connection to the culture and community we cover."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I apply to be featured in WAJ Magazine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fill out the submission form at wajmagazine.com/features with your background, your story, and why you feel your voice belongs in WAJ Magazine. Our editorial team reviews every submission and responds within 30 days if you are selected."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who does WAJ Magazine feature?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WAJ Magazine features New Jersey creatives, musicians, entrepreneurs, athletes, community leaders, fashion professionals, and food industry personalities. We cover anyone doing meaningful work who has a connection to New Jersey culture."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to hear back after submitting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our editorial team reviews all submissions and responds within 30 days if you have been selected for a feature."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://wajmagazine.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Get Featured",
+      "item": "https://wajmagazine.com/features"
+    }
+  ]
+}
+  </script>
+  <meta property="og:image" content="https://wajmagazine.com/assets/images/Cover_2_.png"/>
+  <meta property="og:image:width" content="800"/>
+  <meta property="og:image:height" content="1067"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://wajmagazine.com/assets/images/Cover_2_.png"/>
+  <meta name="twitter:site" content="@wearejerseyent"/>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4281210410485438" crossorigin="anonymous"></script>
+<style id="merch-nav-style">.nav-merch-cta{background:#7A0000!important;color:#fff!important;padding:7px 16px!important;border-radius:2px!important;font-weight:700!important;letter-spacing:.06em!important;white-space:nowrap!important;display:inline-block!important;text-decoration:none!important}.nav-merch-cta:hover{background:#5a0000!important;color:#fff!important;transform:translateY(-1px)!important}</style>
+<style>/* tighter top menu on small laptops/tablets */@media (min-width:901px) and (max-width:1280px){.nav-links{gap:14px!important}.nav-links a{letter-spacing:.08em!important}.nav-links .nav-ent{padding:8px 12px!important;white-space:nowrap}}@media (max-width:1080px){.nav-links{display:none!important}.nav-hamburger{display:flex!important}}</style>
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo"><img src="/assets/images/waj-red-logo.png" alt="WAJ Magazine"/></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/issues">Issues</a></li>
+      <li><a href="/features" class="active">Features</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/shop">Shop</a></li><li><a href="/apparel" target="_blank" rel="noopener">Apparel</a></li>
+      <li><a href="/events">Events</a></li>
+      <li><a href="/advertise">Advertise</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/press">Press</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="https://www.wearejerseyent.com" target="_blank" class="nav-ent">We Are Jersey ENT ↗</a></li>
+    </ul>
+    <button class="nav-hamburger" onclick="openMobileMenu()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="features-hero">
+    <div class="hero-inner">
+      <span class="hero-eyebrow">WAJ Magazine Features</span>
+      <h1>GET<br/>FEATURED</h1>
+      <p>WAJ Magazine has been amplifying the voices of creatives, entrepreneurs, athletes, and community leaders since 2014. We believe every story deserves to be told — and we choose our features based on merit, not money.</p>
+      <div class="merit-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A0000" stroke-width="2.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span>Merit-Based Selection — No Payment Required</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-section">
+    <div class="section-header">
+      <h2>How It Works</h2>
+      <div class="line"></div>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3>Submit Your Story</h3>
+        <p>Fill out the form below with your background, your story, and why you believe your voice belongs in WAJ Magazine.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3>Editorial Review</h3>
+        <p>Our team reviews every submission personally. We look at your story, your impact on the community, and your cultural significance.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3>We Reach Out</h3>
+        <p>If selected, a member of our editorial team will contact you within 30 days to discuss scheduling, photos, and your feature.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <h3>Your Story, Published</h3>
+        <p>Your feature goes live in WAJ Magazine — print and digital — reaching our audience of creatives, tastemakers, and culture lovers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE FEATURE -->
+  <section class="cat-section">
+    <div class="section-header">
+      <h2>Who We Feature</h2>
+      <div class="line"></div>
+    </div>
+    <p style="font-size:14px;color:var(--text-muted);line-height:1.8;max-width:640px;">We have featured over 500 voices across music, sports, fashion, food, business, and community activism. If you're doing something worth talking about in New Jersey and beyond, we want to hear from you.</p>
+    <div class="cat-grid">
+      <div class="cat-item">
+        <div class="cat-dot"></div>
+        <div>
+          <h4>Artists & Musicians</h4>
+          <p>Recording artists, producers, DJs, visual artists, photographers, and creative directors making an impact in their field.</p>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-dot"></div>
+        <div>
+          <h4>Entrepreneurs & Business Owners</h4>
+          <p>Founders, CEOs, and small business owners building something meaningful in New Jersey and beyond.</p>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-dot"></div>
+        <div>
+          <h4>Athletes & Sports Figures</h4>
+          <p>Professional and amateur athletes, coaches, and sports personalities with a story bigger than the game.</p>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-dot"></div>
+        <div>
+          <h4>Community Leaders</h4>
+          <p>Activists, nonprofit founders, educators, and changemakers creating real impact in their communities.</p>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-dot"></div>
+        <div>
+          <h4>Fashion & Lifestyle</h4>
+          <p>Designers, stylists, influencers, and tastemakers shaping culture through personal expression and creativity.</p>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-dot"></div>
+        <div>
+          <h4>Food & Hospitality</h4>
+          <p>Chefs, restaurateurs, culinary innovators, and food personalities building dining culture in the Garden State.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMISSION FORM -->
+  <section class="form-section">
+    <div class="form-inner">
+      <div class="section-header">
+        <h2>Submit for Consideration</h2>
+        <div class="line"></div>
+      </div>
+      <p class="intro">Tell us your story. Our editorial team reads every submission and selects features based entirely on merit — your impact, your story, and your connection to the culture we cover. There is no fee to submit or to be featured.</p>
+
+      <!-- Success message -->
+      <div id="feature-success">
+        <div class="check">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+        </div>
+        <h3>Submission Received!</h3>
+        <p>Thank you for reaching out. Our editorial team will review your submission and be in touch within 30 days if you're selected for a feature. We appreciate your patience — and your story.</p>
+      </div>
+
+      <form id="feature-form" name="waj-features" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="waj-features"/>
+        <p style="display:none;"><input name="bot-field"/></p>
+
+        <div class="merit-notice">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A0000" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <p><strong>No payment is required to submit or to be featured.</strong> Selection is based entirely on merit — your story, your impact, and your connection to the culture and community we cover. Submitting does not guarantee publication.</p>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name *</label>
+            <input type="text" name="first-name" required placeholder="First name"/>
+          </div>
+          <div class="form-group">
+            <label>Last Name *</label>
+            <input type="text" name="last-name" required placeholder="Last name"/>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" name="email" required placeholder="your@email.com"/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="(000) 000-0000"/>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name / Brand / Stage Name *</label>
+            <input type="text" name="brand-name" required placeholder="What should we call you?"/>
+          </div>
+          <div class="form-group">
+            <label>City & State *</label>
+            <input type="text" name="location" required placeholder="e.g. Newark, NJ"/>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Category *</label>
+          <select name="category" required>
+            <option value="" disabled selected>Select the best fit</option>
+            <option>Artist / Musician</option>
+            <option>Entrepreneur / Business Owner</option>
+            <option>Athlete / Sports Figure</option>
+            <option>Community Leader / Activist</option>
+            <option>Fashion / Lifestyle</option>
+            <option>Food / Hospitality</option>
+            <option>Influencer / Content Creator</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Your Social Media Handles</label>
+          <input type="text" name="social-media" placeholder="@instagram @tiktok @twitter — list all that apply"/>
+        </div>
+
+        <div class="form-group">
+          <label>Tell Us Your Story *</label>
+          <textarea name="story" required rows="8" id="storyText"
+            placeholder="Who are you, what do you do, and why does your story matter? Tell us about your journey, your impact on the community, and what makes you stand out. The more detail the better — our editors want to understand the full picture."
+            oninput="updateStoryCount(this)"></textarea>
+          <div class="char-count">
+            <span id="storyWords" style="color:#555;">0 words</span>
+            <span style="margin:0 6px;">·</span>
+            <span style="color:#555;">Minimum 100 words recommended</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Why WAJ Magazine?</label>
+          <textarea name="why-waj" rows="4"
+            placeholder="Why do you feel WAJ Magazine is the right platform for your story? What connection do you have to the community and culture we cover?"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Links / Portfolio / Press</label>
+          <input type="text" name="links" placeholder="Website, press coverage, YouTube, music, any relevant links"/>
+        </div>
+
+        <div class="form-group">
+          <label>How Did You Hear About Us?</label>
+          <select name="referral">
+            <option value="" disabled selected>Select one</option>
+            <option>Instagram</option>
+            <option>TikTok</option>
+            <option>Facebook</option>
+            <option>Twitter / X</option>
+            <option>Word of Mouth</option>
+            <option>Google Search</option>
+            <option>We Are Jersey ENT</option>
+            <option>I've been featured before</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+                <div class="captcha-row">
+          <span class="captcha-question">What is 3 + 4?</span>
+          <input type="text" class="captcha-input" placeholder="?" autocomplete="off" maxlength="3" inputmode="numeric"/>
+          <span class="captcha-label">Spam protection — please answer</span>
+        </div>
+        <button type="submit" class="btn-submit-feature" id="featureSubmitBtn">
+          Submit for Consideration
+        </button>
+        <p style="font-size:11px;color:#555;text-align:center;margin-top:12px;">By submitting this form you agree to our <a href="/privacy" style="color:#888;">Privacy Policy</a> and <a href="/terms" style="color:#888;">Terms of Service</a>. Submission does not guarantee publication.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- PAST FEATURES / COVER STRIP -->
+  <section class="past-section">
+    <div class="section-header">
+      <h2>Past Cover Features</h2>
+      <div class="line"></div>
+      <a href="/issues" style="font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--crimson);white-space:nowrap;">View All Issues ↗</a>
+    </div>
+    <p style="font-size:14px;color:var(--text-muted);margin-bottom:32px;max-width:600px;">Over 10 years and 42+ issues, we have had the privilege of featuring some of New Jersey's most inspiring voices on our cover.</p>
+    <div class="covers-strip">
+      <img src="../assets/images/Cover_2_.png" alt="Honey Bxby WAJ Magazine Issue 042 Cover"/>
+      <img src="../assets/images/Magazine_Cover.png" alt="DJ Taj WAJ Magazine Issue 042 Cover"/>
+      <img src="../assets/images/spring2025.png" alt="DJ Smallz 732 WAJ Magazine Issue 041 Cover"/>
+      <img src="../assets/images/Spring20252.png" alt="Qaysean Williams WAJ Magazine Issue 041 Cover"/>
+      <img src="../assets/images/winterSpring2023.png" alt="Shakur Stevenson WAJ Magazine Issue 039 Cover"/>
+      <img src="../assets/images/fall2023.png" alt="Malcolm Jenkins Foundation WAJ Magazine Issue 037 Cover"/>
+      <img src="../assets/images/fall2022.png" alt="Frankie Edgar x Tobias Eats WAJ Magazine Issue 036 Cover"/>
+      <img src="../assets/images/Spring2023.png" alt="Mapy WAJ Magazine Issue 038 Cover"/>
+      <img src="../assets/images/summer_2022.png" alt="Pilar Scratch and River Mason WAJ Magazine Issue 035 Cover"/>
+      <img src="../assets/images/jan2022.png" alt="Uniiqu3 WAJ Magazine Issue 033 Cover"/>
+      <img src="../assets/images/jan2021.png" alt="Kertasy WAJ Magazine January 2021 Cover"/>
+      <img src="../assets/images/Nov2020.png" alt="Reggie Couz WAJ Magazine November 2020 Cover"/>
+    </div>
+  </section>
+
+  
+  <!-- Advertise CTA -->
+  <section style="background:#F6F6F6;border-top:1px solid #E0E0E0;border-bottom:1px solid #E0E0E0;padding:40px 60px;">
+    <div style="max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;" id="advertise-cta-strip">
+      <div>
+        <p style="font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#7A0000;margin-bottom:6px;">For Brands & Businesses</p>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.04em;color:#1A1A1A;margin-bottom:6px;">Want to Advertise in WAJ Magazine?</h3>
+        <p style="font-size:13px;color:#555;">Reach New Jersey's most engaged community of creatives and tastemakers. Packages from $199.</p>
+      </div>
+      <a href="/advertise" style="display:inline-block;padding:14px 36px;background:#7A0000;color:#fff;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;text-decoration:none;">Advertise With Us →</a>
+    </div>
+  </section>
+  <footer>
+    <p>© 2025 WAJ Magazine / We Are Jersey ENT LLC. All rights reserved. ·
+      <a href="/privacy" style="color:#888;text-decoration:underline;">Privacy Policy</a> ·
+      <a href="/terms" style="color:#888;text-decoration:underline;">Terms of Service</a> · <a href="/pages/shipping-refunds-and-return-policy" style="color:#888;text-decoration:underline;">Shipping &amp; Returns</a>
+    </p>
+    <a href="https://www.wearejerseyent.com" target="_blank" class="ent-link">↗ We Are Jersey ENT</a>
+  </footer>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-backdrop" id="mobileBackdrop" onclick="closeMobileMenu()"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <img src="/assets/images/waj-red-logo.png" alt="WAJ Magazine"/>
+      <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/issues">Issues</a></li>
+      <li><a href="/features">Features</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/shop">Shop</a></li><li><a href="/apparel" target="_blank" rel="noopener">Apparel</a></li>
+      <li><a href="/events">Events</a></li>
+      <li><a href="/advertise">Advertise</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/press">Press</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="https://www.wearejerseyent.com" target="_blank" class="mobile-ent">We Are Jersey ENT ↗</a></li>
+    </ul>
+  </div>
+
+  <script>
+    // Word count for story field
+    function updateStoryCount(el) {
+      const words = el.value.trim() === '' ? [] : el.value.trim().split(/\s+/).filter(w => w.length > 0);
+      const count = words.length;
+      const display = document.getElementById('storyWords');
+      display.textContent = count + (count === 1 ? ' word' : ' words');
+      display.style.color = count < 100 ? '#cc6600' : '#7A0000';
+    }
+
+    // Form submission
+    document.getElementById('feature-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (!validateCaptcha('feature-form')) { alert('Please solve the math question correctly.'); return; }
+      const form = this;
+      const btn = document.getElementById('featureSubmitBtn');
+      btn.disabled = true;
+      btn.textContent = 'Submitting...';
+      const data = new FormData(form);
+      fetch(window.location.href, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+        body: new URLSearchParams(data).toString()
+      })
+      .then(() => {
+        form.style.display = 'none';
+        document.getElementById('feature-success').style.display = 'block';
+        window.scrollTo({top: document.querySelector('.form-section').offsetTop - 80, behavior: 'smooth'});
+      })
+      .catch(() => { form.submit(); });
+    });
+
+    // Mobile menu
+    function openMobileMenu() {
+      document.getElementById('mobileDrawer').classList.add('open');
+      document.getElementById('mobileBackdrop').classList.add('open');
+      document.querySelector('.nav-hamburger').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobileDrawer').classList.remove('open');
+      document.getElementById('mobileBackdrop').classList.remove('open');
+      document.querySelector('.nav-hamburger').classList.add('active');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileMenu(); });
+  </script>
+
+  <style>
+    .mobile-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:150;opacity:0;transition:opacity .25s;}
+    .mobile-backdrop.open{display:block;opacity:1;}
+    .mobile-drawer{position:fixed;top:0;right:0;bottom:0;width:280px;background:#fff;z-index:151;border-left:3px solid #7A0000;transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;}
+    .mobile-drawer.open{transform:translateX(0);}
+    .mobile-drawer-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #E0E0E0;}
+    .mobile-drawer-header img{height:38px;}
+    .mobile-close{background:none;border:none;font-size:22px;color:#888;cursor:pointer;padding:4px;}
+    .mobile-nav-links{list-style:none;padding:16px 0;flex:1;overflow-y:auto;}
+    .mobile-nav-links li a{display:block;padding:14px 24px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#555;border-bottom:1px solid #F0F0F0;transition:color .15s;}
+    .mobile-nav-links li a:hover{color:#7A0000;}
+    .mobile-nav-links li a.mobile-ent{margin:16px 20px 0;display:block;text-align:center;padding:13px;background:#7A0000;color:#fff;border-bottom:none;}
+  </style>
+
+
+  <script>
+  // ── CAPTCHA HELPER ──
+  function generateCaptcha(formId) {
+    const a = Math.floor(Math.random()*10)+1;
+    const b = Math.floor(Math.random()*10)+1;
+    const form = document.getElementById(formId);
+    if (!form) return;
+    const row = form.querySelector('.captcha-row');
+    if (!row) return;
+    const q = row.querySelector('.captcha-question');
+    const input = row.querySelector('.captcha-input');
+    if (q) q.textContent = 'What is ' + a + ' + ' + b + '?';
+    if (input) { input.value=''; input.dataset.answer = String(a+b); }
+  }
+  function validateCaptcha(formId) {
+    const form = document.getElementById(formId);
+    if (!form) return true;
+    const input = form.querySelector('.captcha-input');
+    if (!input) return true;
+    const correct = input.dataset.answer;
+    if (input.value.trim() !== correct) {
+      input.classList.add('error');
+      input.focus();
+      setTimeout(() => generateCaptcha(formId), 1500); // refresh question
+      return false;
+    }
+    return true;
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    ['contact-form','advertise-form','feature-form','submitPostForm','submitForm'].forEach(id => {
+      const f = document.getElementById(id);
+      if (f) generateCaptcha(id);
+    });
+  });
+  </script>
+</body>
+</html>
