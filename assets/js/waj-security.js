@@ -10,7 +10,7 @@
   // ── Turnstile site key (public — safe in frontend code)
   // Replace with your actual site key from Cloudflare Turnstile dashboard
   // dash.cloudflare.com → Turnstile → Add Site → Managed mode → copy Site Key
-  var TURNSTILE_SITE_KEY = 'YOUR_TURNSTILE_SITE_KEY'; // ← set this
+  var TURNSTILE_SITE_KEY = '0x4AAAAAAHH8Q4j6h1Ufohj6';
 
   // ── Local rate limiting via localStorage
   var LIMITS = {
